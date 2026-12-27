@@ -1,16 +1,19 @@
-## Hi there 👋
+# Vaminos Productions LLP
 
-<!--
-**vaminos-productions/vaminos-productions** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web, brand and app design studio in Kerala, India and Doha, Qatar.
 
-Here are some ideas to get you started:
+We design and build websites, ecommerce stores, web applications and brand identities for businesses and startups. Founded in 2019 and registered as an LLP in 2025.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What we do
+
+- Website design and development, in WordPress and React
+- Ecommerce builds
+- Custom web applications
+- Brand identity and visual design
+- Site structure and technical SEO
+
+## Where we work
+
+Clients across Kerala and Bengaluru in India, and in the UK, the USA and the GCC.
+
+**Website:** https://vaminosproductions.com
